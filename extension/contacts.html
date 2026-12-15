@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenProfile · Thunderbird</title><link rel="icon" href="icon.svg"><link rel="stylesheet" href="page.css">
+<script type="module" src="page.js"></script></head>
+<body><main>
+<header><img src="logo.svg" alt="OpenProfile" width="174" height="50"><span>Thunderbird</span></header>
+<h1 data-i="headline"></h1><p data-i="intro"></p>
+<section><form id="lookup">
+<div class="grid">
+<label><span data-i="bookLabel"></span><select id="book" required></select></label>
+<label><span data-i="contact"></span><select id="contact"></select></label>
+</div>
+<label for="source" data-i="source"></label>
+<div class="lookup"><input id="source" required maxlength="200" placeholder="poolie" autocomplete="off" spellcheck="false"><button data-i="lookup"></button></div>
+<p class="small" data-i="privacy"></p>
+<button type="button" class="demo" id="example" data-i="example"></button>
+</form>
+<div role="status" id="status"></div>
+<form id="review" hidden><div class="summary"><div><h2 id="name"></h2><p id="subtitle"></p></div><button type="button" class="light" id="cancel" data-i="cancel"></button></div>
+<p id="target"></p><div id="rows"></div>
+<div class="footer"><p class="small" data-i="hint"></p><button id="save"></button></div>
+</form></section>
+<div class="summary"><h2 data-i="connected"></h2><button class="light" id="refresh" data-i="refresh"></button></div>
+<div id="list"></div>
+<label class="toggle"><input type="checkbox" id="auto"><span data-i="auto"></span></label>
+</main></body></html>

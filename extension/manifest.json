@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "OpenProfile",
+  "description": "Review and apply public profile changes to contacts in a local Thunderbird address book.",
+  "version": "0.1.0",
+  "author": "OpenProfile",
+  "homepage_url": "https://openprofile.id/",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "contacts@openprofile.id",
+      "strict_min_version": "140.0"
+    }
+  },
+  "permissions": ["addressBooks", "storage", "alarms"],
+  "host_permissions": ["https://openprofile.id/*"],
+  "icons": {"32": "icon.svg", "64": "icon.svg"},
+  "action": {"default_icon": "icon.svg", "default_title": "OpenProfile"},
+  "background": {"scripts": ["background.js"], "type": "module"}
+}
